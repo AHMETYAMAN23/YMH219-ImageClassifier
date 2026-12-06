@@ -1,0 +1,55 @@
+{
+  "Labels": [
+    "Ay\u00E7i\u00E7e\u011Fi",
+    "G\u00FCl",
+    "Karahindiba",
+    "Lale",
+    "Papatya"
+  ],
+  "TrainedAt": "2026-12-06T22:05:01.3789809+03:00",
+  "TrainImageCount": 320,
+  "TestImageCount": 80,
+  "TestAccuracy": 0.775,
+  "TrainingSeconds": 10.1,
+  "Featurizer": "ResNet18 (ONNX, ImageNet \u00F6n e\u011Fitimli)",
+  "Trainer": "LbfgsMaximumEntropy (\u00E7ok s\u0131n\u0131fl\u0131 lojistik regresyon)",
+  "Environment": "CPU (16 mant\u0131ksal \u00E7ekirdek), GPU kullan\u0131lmad\u0131, Microsoft Windows 10.0.26200",
+  "Categories": [
+    {
+      "Label": "Ay\u00E7i\u00E7e\u011Fi",
+      "TrainCount": 64,
+      "TestCount": 16,
+      "Correct": 13,
+      "Accuracy": 0.8125
+    },
+    {
+      "Label": "G\u00FCl",
+      "TrainCount": 64,
+      "TestCount": 16,
+      "Correct": 12,
+      "Accuracy": 0.75
+    },
+    {
+      "Label": "Karahindiba",
+      "TrainCount": 64,
+      "TestCount": 16,
+      "Correct": 15,
+      "Accuracy": 0.9375
+    },
+    {
+      "Label": "Lale",
+      "TrainCount": 64,
+      "TestCount": 16,
+      "Correct": 11,
+      "Accuracy": 0.6875
+    },
+    {
+      "Label": "Papatya",
+      "TrainCount": 64,
+      "TestCount": 16,
+      "Correct": 11,
+      "Accuracy": 0.6875
+    }
+  ],
+  "Summary": "5 kategori (Ay\u00E7i\u00E7e\u011Fi, G\u00FCl, Karahindiba, Lale, Papatya) \u2022 test do\u011Frulu\u011Fu %77,5 \u2022 06.12.2026 22:05"
+}
